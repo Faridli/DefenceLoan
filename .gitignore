@@ -14,4 +14,4 @@ db.sqlite3
 *.swp
 *.sqlite3
 /staticfiles/
-.env
+config.bat
